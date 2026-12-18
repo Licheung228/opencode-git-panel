@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# local state and logs
+.DS_Store
+*.log
+.env
+.env.*
+coverage/
+
+# editor / tooling
+.idea/
+.vscode/
+*.tsbuildinfo
+
+# NOTE: dist/ is intentionally tracked: OpenCode Desktop loads
+# dist/gui-experimental.cjs directly from the plugin directory.

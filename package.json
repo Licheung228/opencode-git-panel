@@ -1,0 +1,46 @@
+{
+  "name": "opencode-git-panel",
+  "version": "0.1.0",
+  "description": "OpenCode 插件：多仓库 Git 状态面板、自研差异查看器与文件右键菜单（Desktop + TUI）",
+  "private": true,
+  "license": "MIT",
+  "author": "Licheung228",
+  "type": "module",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "git",
+    "diff",
+    "tui",
+    "desktop"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Licheung228/opencode-git-panel.git"
+  },
+  "homepage": "https://github.com/Licheung228/opencode-git-panel#readme",
+  "bugs": {
+    "url": "https://github.com/Licheung228/opencode-git-panel/issues"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./tui": "./src/tui.tsx",
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "scripts": {
+    "build": "vite build",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.gui.json",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "^2.5.1",
+    "@opencode/theme": "^2.5.1",
+    "@opentui/core": "^0.9.18",
+    "@opentui/solid": "^0.9.18",
+    "@types/node": "^26.6.12",
+    "solid-js": "^1.9.21",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vite-plugin-solid": "^2.11.17"
+  }
+}
