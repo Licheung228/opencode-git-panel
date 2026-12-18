@@ -1,0 +1,13 @@
+id = "git-panel"
+name = "Git 面板"
+version = "0.2.0"
+contract = "1.21"
+description = "在侧栏探查工作区中的 Git 仓库，查看分支与更改、暂存并提交，使用宿主原生差异视图查看文件差异"
+authors = ["Licheung228"]
+homepage = "https://github.com/Licheung228/opencode-git-panel"
+license = "MIT"
+capabilities = ["server-write", "process"]
+
+[[stores]]
+name = "diffMode"
+scope = "global"

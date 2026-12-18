@@ -1,7 +1,7 @@
 {
   "name": "opencode-git-panel",
-  "version": "0.1.0",
-  "description": "OpenCode 插件：多仓库 Git 状态面板、自研差异查看器与文件右键菜单（Desktop + TUI）",
+  "version": "0.2.0",
+  "description": "OpenCode 插件：多仓库 Git 状态面板、原生差异查看器、中文右键菜单与 TUI（Desktop 2.6.3+ Psychoscript）",
   "private": true,
   "license": "MIT",
   "author": "Licheung228",
@@ -9,6 +9,7 @@
   "keywords": [
     "opencode",
     "opencode-plugin",
+    "psychoscript",
     "git",
     "diff",
     "tui",
@@ -25,22 +26,23 @@
   "exports": {
     ".": "./src/index.ts",
     "./tui": "./src/tui.tsx",
-    "./gui-experimental": "./dist/gui-experimental.cjs"
+    "./gui-experimental": "./gui/plugin.toml"
   },
+  "files": [
+    "src",
+    "gui"
+  ],
   "scripts": {
-    "build": "vite build",
-    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.gui.json",
+    "typecheck": "tsc -p tsconfig.json && npm run check:gui --silent",
+    "check:gui": "node --check gui/init.js && node --check gui/main.js && node --check gui/diff.js && node --check gui/actions.js && node --check gui/logic.js",
     "test": "bun test"
   },
   "devDependencies": {
-    "@opencode/plugin": "^2.5.1",
-    "@opencode/theme": "^2.5.1",
+    "@opencode/plugin": "^2.6.3",
     "@opentui/core": "^0.9.18",
     "@opentui/solid": "^0.9.18",
     "@types/node": "^26.6.12",
     "solid-js": "^1.9.21",
-    "typescript": "^5.9.3",
-    "vite": "^7.3.8",
-    "vite-plugin-solid": "^2.11.17"
+    "typescript": "^5.9.3"
   }
 }

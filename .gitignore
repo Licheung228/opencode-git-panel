@@ -13,5 +13,5 @@ coverage/
 .vscode/
 *.tsbuildinfo
 
-# NOTE: dist/ is intentionally tracked: OpenCode Desktop loads
-# dist/gui-experimental.cjs directly from the plugin directory.
+# The Desktop GUI is a Psychoscript plugin in gui/ and needs no build output.
+dist/
